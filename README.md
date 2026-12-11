@@ -12,6 +12,13 @@ The port statically recompiles the PSP’s Allegrex code to C and uses citro3d f
 
 I’ll finish the first Patapon before starting Patapon 2.
 
+## Design notes
+
+- **Why 30 FPS.** Patapon counts beats in game frames, not seconds. At 30 FPS the drums land on the music. Any drop slows the whole rhythm with it, and 60 FPS would play it twice as fast. Holding 30 is about timing, not looks.
+- **Audio paced by the DSP.** Music, drums and chants are the PSP’s SAS voices. The port mixes them and queues them to NDSP at 44.1 kHz in 512-frame buffers, and the DSP sets the pace. That removed 0.1 s of latency that built up when the game ran ahead of the audio.
+- **Cheap calls on the ARM11.** Every recompiled PSP call used to go through a hash-map lookup. A power-of-two table with linear probing replaced it, because the 804 MHz ARM11 pays for every library call on that path.
+- **3D that keeps the beat readable.** Stereo depth comes from each draw’s view-space depth. The drum prompts stay at screen depth. With the 3D slider down, the top screen switches to the 800-pixel wide mode.
+
 ## Azahar screenshots
 
 | Mission 4 in FEVER | Patapolis |
