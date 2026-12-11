@@ -2,7 +2,10 @@
 
 My New Nintendo 3DS XL port of Patapon passes scripted runs of missions 1–7 in Azahar, in both stereoscopic 3D and wide 2D. I’m targeting the PSP original’s 30 FPS and tuning drum timing on the XL. **No public build yet.**
 
-[![Watch Patapon running on a New 3DS XL](https://i.ytimg.com/vi/D2_YirYnTB8/maxresdefault.jpg)](https://youtu.be/D2_YirYnTB8)
+https://github.com/user-attachments/assets/a37974e1-9b9c-4354-8316-a32fca8e1ba8
+
+[Watch on YouTube](https://youtu.be/D2_YirYnTB8)
+
 
 ## Controls and runtime
 
