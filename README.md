@@ -1,21 +1,25 @@
 # Patapon on New Nintendo 3DS
 
-The PSP game's Allegrex code is statically recompiled to C. The 3DS runtime draws through citro3d and sends audio to NDSP. The top screen supports stereoscopic 3D and 800-pixel-wide 2D. The touchscreen handles Patapolis navigation and shows the rhythm indicator in missions.
+[Patapon on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=patapon)
+
+[![Watch Patapon on New 3DS — A Sneak Peek](https://i.ytimg.com/vi/D2_YirYnTB8/maxresdefault.jpg)](https://youtu.be/D2_YirYnTB8)
+
+[Watch the New 3DS XL footage on YouTube](https://youtu.be/D2_YirYnTB8)
+
+Patapon is well into development on New 3DS. Mission gameplay and touch navigation in Patapolis are running, with stereoscopic 3D or 800-pixel-wide 2D on the top screen and the rhythm indicator on the lower screen. I’m targeting the PSP original’s 30 FPS to preserve its animation and drum timing.
+
+The port statically recompiles the PSP’s Allegrex code to C. Rendering goes through citro3d and audio through NDSP. Scripted Azahar runs have cleared missions 1–7 in both wide 2D and stereo. I’m tuning drum-input latency, frame pacing, and audio on the New 3DS XL.
 
 | Mission 4 | Patapolis |
 | --- | --- |
 | ![Mission 4 in FEVER with the rhythm indicator lit on the lower screen](screenshots/mission-4.jpg) | ![Patapolis with the village and its touch navigation controls on both screens](screenshots/patapolis.jpg) |
 
-*Azahar captures in New 3DS mode.*
+*Screenshots captured in Azahar in New 3DS mode.*
 
-## Tested
+## What’s next
 
-Missions 1–7 have passing scripted Azahar runs in wide 2D and stereo. The captures below show Mission 4 in FEVER and touch navigation in Patapolis.
+I’m finishing the first Patapon before moving on to Patapon 2. I’d also like to tackle Patapon 3 after that. The reference for this port is the US PSP UMD (UCUS-98711 v1.00).
 
-## Next
+Use **Watch → All Activity** for progress updates. Public builds are pending.
 
-Run a full mission on a New 3DS XL and measure drum-input timing, frame pacing, and audio underruns. The reference game is PATAPON for PSP (US UMD, UCUS-98711 v1.00).
-
-## Follow development
-
-Use **Watch → All Activity** for project notifications. The port is in development. Public builds are pending.
+[Georgi Tsvetanski’s portfolio](https://www.tsvetanski.com/)
